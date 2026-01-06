@@ -1,0 +1,23 @@
+stu1 = input().split()
+stu2 = input().split()
+# stu1 และ stu2 เป็นลิสต์[ ID, GPAX, compprog, cal1, cal2 ]
+id1 = stu1[0]
+id2 = stu2[0]
+if ((stu1[2]>"A") or (stu1[3]>"C") or (stu1[4]>"C")) and ((stu2[2]>"A") or (stu2[3]>"C") or (stu2[4]>"C")):
+  print("None")
+elif (not((stu1[2]>"A") or (stu1[3]>"C") or (stu1[4]>"C"))) and ((stu2[2]>"A") or (stu2[3]>"C") or (stu2[4]>"C")):
+  print(id1)
+elif ((stu1[2]>"A") or (stu1[3]>"C") or (stu1[4]>"C")) and (not((stu2[2]>"A") or (stu2[3]>"C") or (stu2[4]>"C"))):
+  print(id2)
+else:
+  if stu1[1] > stu2[1] :
+    print(id1)
+  elif stu1[1] < stu2[1] :
+    print(id2)
+  else :
+    if stu1[3::] < stu2[3::] :
+      print(id1)
+    elif stu1[3::] > stu2[3::] :
+      print(id2)
+    else :
+      print("Both")
